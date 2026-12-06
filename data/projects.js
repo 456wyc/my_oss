@@ -1,6 +1,6 @@
 /* 自动生成，请勿手改；执行 npm run sync 更新 */
 window.PROJECTS = {
-  "generatedAt": "2026-12-05T12:14:09.337Z",
+  "generatedAt": "2026-12-06T12:11:28.071Z",
   "owner": {
     "login": "456wyc",
     "name": "456wyc",
