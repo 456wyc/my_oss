@@ -1,6 +1,6 @@
 /* 自动生成，请勿手改；执行 npm run sync 更新 */
 window.PROJECTS = {
-  "generatedAt": "2027-01-01T11:24:27.339Z",
+  "generatedAt": "2027-01-02T10:35:34.950Z",
   "owner": {
     "login": "456wyc",
     "name": "456wyc",
@@ -8,7 +8,7 @@ window.PROJECTS = {
     "avatarUrl": "https://avatars.githubusercontent.com/u/3086528?v=4",
     "htmlUrl": "https://github.com/456wyc",
     "publicRepos": 33,
-    "followers": 26
+    "followers": 25
   },
   "projects": [
     {
